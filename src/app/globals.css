@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+:root {
+  --tw-bg: #000000;
+  --tw-sidebar: #111111;
+  --tw-card: #161616;
+  --tw-card-hover: #1e1e1e;
+  --tw-border: #222222;
+  --tw-text: #ffffff;
+  --tw-text-muted: #888888;
+  --tw-green: #34d399;
+  --tw-red: #ef4444;
+  --tw-accent: #3b82f6;
+  --tw-indigo: #6366f1;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: var(--tw-bg);
+  color: var(--tw-text);
+  overflow: hidden;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--tw-border);
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #444;
+}
